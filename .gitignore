@@ -1,0 +1,11 @@
+# Temporary public-source checkout used only to obtain the CSV files.
+.source_dataset/
+
+# Generated build folders.
+.pptx_build/
+.all_tasks_build/
+.pptx_check/
+
+# Superseded one-slide EXPLAIN draft.
+ScienceQtech_EXPLAIN_Indexing.pptx
+docs/explain-plan-illustrative.png
